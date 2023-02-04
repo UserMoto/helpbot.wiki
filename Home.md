@@ -7,6 +7,10 @@
 - `import vk_api`
 - `import from vk_api.longpoll import VkLongPoll, VkEventType`
 
+*  ## Подключаем токен
+
+- `vk_session = vk_api.VkApi(token='токен с доступом к сообщениям и фото')`
+
 * ## Вызываем longpoll
 
 - `longpoll = VkLongPoll(vk_session)`
